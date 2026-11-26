@@ -1,0 +1,11 @@
+{
+  "name": "PathEcho",
+  "description": "Offline, low-battery long-range camera vision assistant for low-vision users with pocket-mode spatial audio feedback, hands-free voice control, and full screen-reader support.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
